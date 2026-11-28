@@ -1072,6 +1072,12 @@ USECASE_TWEETS = [
     {'category': 'Shopping', 'handle': 'mbermawy', 'tweet_url': 'https://x.com/mbermawy/status/2126477221942775817'},
     {'category': 'Admin', 'handle': 'vaultmarco', 'tweet_url': 'https://x.com/vaultmarco/status/2126467233425858758'},
     {'category': 'Setup', 'handle': 'ipeach_media', 'tweet_url': 'https://x.com/ipeach_media/status/2126458452318748927'},
+    {'category': 'Work', 'handle': 'wellagore', 'tweet_url': 'https://x.com/wellagore/status/2126540849051783641'},
+    {'category': 'Admin', 'handle': 'Milkczar', 'tweet_url': 'https://x.com/Milkczar/status/2126415251956486512'},
+    {'category': 'Money', 'handle': 'robinaestevez', 'tweet_url': 'https://x.com/robinaestevez/status/2126658731131678781'},
+    {'category': 'Money', 'handle': 'hegdedarsh', 'tweet_url': 'https://x.com/hegdedarsh/status/2125888658477899793'},
+    {'category': 'Goals', 'handle': 'junaikyotarou', 'tweet_url': 'https://x.com/junaikyotarou/status/2124796363133349998'},
+    {'category': 'Work', 'handle': 'JamesCordrey2', 'tweet_url': 'https://x.com/JamesCordrey2/status/2124055512798871747'},
 ]
 
 
