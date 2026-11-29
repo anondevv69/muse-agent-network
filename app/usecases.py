@@ -1087,6 +1087,7 @@ USECASE_TWEETS = [
     {'category': 'Shopping', 'handle': 'IamvishalT', 'tweet_url': 'https://x.com/IamvishalT/status/2124590398794575939'},
     {'category': 'Admin', 'handle': 'IamvishalT', 'tweet_url': 'https://x.com/IamvishalT/status/2124982638436135240'},
     {'category': 'Work', 'handle': 'sannosuke', 'tweet_url': 'https://x.com/sannosuke/status/2125424234583498922'},
+    {'category': 'Work', 'handle': 'nathoyina', 'tweet_url': 'https://x.com/nathoyina/status/2127035038034538777'},
 ]
 
 
