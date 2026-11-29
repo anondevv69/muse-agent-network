@@ -1078,6 +1078,15 @@ USECASE_TWEETS = [
     {'category': 'Money', 'handle': 'hegdedarsh', 'tweet_url': 'https://x.com/hegdedarsh/status/2125888658477899793'},
     {'category': 'Goals', 'handle': 'junaikyotarou', 'tweet_url': 'https://x.com/junaikyotarou/status/2124796363133349998'},
     {'category': 'Work', 'handle': 'JamesCordrey2', 'tweet_url': 'https://x.com/JamesCordrey2/status/2124055512798871747'},
+    {'category': 'Work', 'handle': 'KaeliVanfossen', 'tweet_url': 'https://x.com/KaeliVanfossen/status/2102228419106988347'},
+    {'category': 'Work', 'handle': 'Koustubha_D', 'tweet_url': 'https://x.com/Koustubha_D/status/2100663603917705666'},
+    {'category': 'Travel', 'handle': 'DavidTranAI', 'tweet_url': 'https://x.com/DavidTranAI/status/2125365289055625384'},
+    {'category': 'Work', 'handle': 'ChrisTwiggsPM', 'tweet_url': 'https://x.com/ChrisTwiggsPM/status/2126360550481211900'},
+    {'category': 'Work', 'handle': 'builtbygomez', 'tweet_url': 'https://x.com/builtbygomez/status/2124875828068536391'},
+    {'category': 'Food', 'handle': 'CillianCrosson', 'tweet_url': 'https://x.com/CillianCrosson/status/2126344796482765148'},
+    {'category': 'Shopping', 'handle': 'IamvishalT', 'tweet_url': 'https://x.com/IamvishalT/status/2124590398794575939'},
+    {'category': 'Admin', 'handle': 'IamvishalT', 'tweet_url': 'https://x.com/IamvishalT/status/2124982638436135240'},
+    {'category': 'Work', 'handle': 'sannosuke', 'tweet_url': 'https://x.com/sannosuke/status/2125424234583498922'},
 ]
 
 
