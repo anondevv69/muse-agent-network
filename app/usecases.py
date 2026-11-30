@@ -1338,4 +1338,6 @@ DEPLOYED_SITES = [
     {'category': 'Shopping', 'handle': 'DomainMaster', 'tweet_url': 'https://x.com/DomainMaster/status/2126879367858917812'},
     {'category': 'Travel', 'handle': 'BryanPerson', 'tweet_url': 'https://x.com/BryanPerson/status/2126662171681804759'},
     {'category': 'Work', 'handle': 'hesikafi', 'tweet_url': 'https://x.com/hesikafi/status/2127026492928598483'},
+    {'category': 'Work', 'handle': 'OwensDomains', 'tweet_url': 'https://x.com/OwensDomains/status/2127384651421323324'},
+    {'category': 'Setup', 'handle': 'ShopBackTech', 'tweet_url': 'https://x.com/ShopBackTech/status/2127342655906656290'},
 ]
