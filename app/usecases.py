@@ -1330,4 +1330,12 @@ DEPLOYED_SITES = [
         "built_with": "Live on Robinhood Chain mainnet: 0.0366 META mint, 3 per wallet, 5% royalties to the treasury; mint proceeds buy more META.",
         "added": "2026-09-22",
     },
+    {'category': 'Events', 'handle': 'ai_ae_fan', 'tweet_url': 'https://x.com/ai_ae_fan/status/2127215727961305613'},
+    {'category': 'Shopping', 'handle': 'TaylorHoliday', 'tweet_url': 'https://x.com/TaylorHoliday/status/2127214171002511529'},
+    {'category': 'Events', 'handle': 'Rise331', 'tweet_url': 'https://x.com/Rise331/status/2127211037133005031'},
+    {'category': 'Work', 'handle': 'nunu_zaz', 'tweet_url': 'https://x.com/nunu_zaz/status/2127204953488044382'},
+    {'category': 'Work', 'handle': 'builtbygomez', 'tweet_url': 'https://x.com/builtbygomez/status/2127201140135670095'},
+    {'category': 'Shopping', 'handle': 'DomainMaster', 'tweet_url': 'https://x.com/DomainMaster/status/2126879367858917812'},
+    {'category': 'Travel', 'handle': 'BryanPerson', 'tweet_url': 'https://x.com/BryanPerson/status/2126662171681804759'},
+    {'category': 'Work', 'handle': 'hesikafi', 'tweet_url': 'https://x.com/hesikafi/status/2127026492928598483'},
 ]
