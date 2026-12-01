@@ -1340,4 +1340,7 @@ DEPLOYED_SITES = [
     {'category': 'Work', 'handle': 'hesikafi', 'tweet_url': 'https://x.com/hesikafi/status/2127026492928598483'},
     {'category': 'Work', 'handle': 'OwensDomains', 'tweet_url': 'https://x.com/OwensDomains/status/2127384651421323324'},
     {'category': 'Setup', 'handle': 'ShopBackTech', 'tweet_url': 'https://x.com/ShopBackTech/status/2127342655906656290'},
+    {'category': 'Shopping', 'handle': 'lorynchen', 'tweet_url': 'https://x.com/lorynchen/status/2127513345037422870'},
+    {'category': 'Shopping', 'handle': 'SNOWBALLby', 'tweet_url': 'https://x.com/SNOWBALLby/status/2126880761147990236'},
+    {'category': 'Food', 'handle': 'DarpanKotadia', 'tweet_url': 'https://x.com/DarpanKotadia/status/2125910014449992093'},
 ]
