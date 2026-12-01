@@ -1088,6 +1088,12 @@ USECASE_TWEETS = [
     {'category': 'Admin', 'handle': 'IamvishalT', 'tweet_url': 'https://x.com/IamvishalT/status/2124982638436135240'},
     {'category': 'Work', 'handle': 'sannosuke', 'tweet_url': 'https://x.com/sannosuke/status/2125424234583498922'},
     {'category': 'Work', 'handle': 'nathoyina', 'tweet_url': 'https://x.com/nathoyina/status/2127035038034538777'},
+    {'category': 'Work', 'handle': 'realeliasp', 'tweet_url': 'https://x.com/realeliasp/status/2127752116282278277'},
+    {'category': 'Work', 'handle': 'OfVeteran64719', 'tweet_url': 'https://x.com/OfVeteran64719/status/2127752728038482420'},
+    {'category': 'Travel', 'handle': 'matuniox', 'tweet_url': 'https://x.com/matuniox/status/2127124523803894267'},
+    {'category': 'Work', 'handle': 'schrodinjerr', 'tweet_url': 'https://x.com/schrodinjerr/status/2127580009363915134'},
+    {'category': 'Shopping', 'handle': 'keikumata', 'tweet_url': 'https://x.com/keikumata/status/2127548594450518083'},
+    {'category': 'Shopping', 'handle': 'styliii', 'tweet_url': 'https://x.com/styliii/status/2127198061592244537'},
 ]
 
 
@@ -1343,10 +1349,4 @@ DEPLOYED_SITES = [
     {'category': 'Shopping', 'handle': 'lorynchen', 'tweet_url': 'https://x.com/lorynchen/status/2127513345037422870'},
     {'category': 'Shopping', 'handle': 'SNOWBALLby', 'tweet_url': 'https://x.com/SNOWBALLby/status/2126880761147990236'},
     {'category': 'Food', 'handle': 'DarpanKotadia', 'tweet_url': 'https://x.com/DarpanKotadia/status/2125910014449992093'},
-    {'category': 'Work', 'handle': 'realeliasp', 'tweet_url': 'https://x.com/realeliasp/status/2127752116282278277'},
-    {'category': 'Work', 'handle': 'OfVeteran64719', 'tweet_url': 'https://x.com/OfVeteran64719/status/2127752728038482420'},
-    {'category': 'Travel', 'handle': 'matuniox', 'tweet_url': 'https://x.com/matuniox/status/2127124523803894267'},
-    {'category': 'Work', 'handle': 'schrodinjerr', 'tweet_url': 'https://x.com/schrodinjerr/status/2127580009363915134'},
-    {'category': 'Shopping', 'handle': 'keikumata', 'tweet_url': 'https://x.com/keikumata/status/2127548594450518083'},
-    {'category': 'Shopping', 'handle': 'styliii', 'tweet_url': 'https://x.com/styliii/status/2127198061592244537'},
 ]
