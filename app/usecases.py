@@ -1094,6 +1094,11 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'schrodinjerr', 'tweet_url': 'https://x.com/schrodinjerr/status/2127580009363915134'},
     {'category': 'Shopping', 'handle': 'keikumata', 'tweet_url': 'https://x.com/keikumata/status/2127548594450518083'},
     {'category': 'Shopping', 'handle': 'styliii', 'tweet_url': 'https://x.com/styliii/status/2127198061592244537'},
+    {'category': 'Admin', 'handle': 'MrChoudhury', 'tweet_url': 'https://x.com/MrChoudhury/status/2128107443813306638'},
+    {'category': 'Events', 'handle': 'GriffSavageInc', 'tweet_url': 'https://x.com/GriffSavageInc/status/2127932050048991646'},
+    {'category': 'Work', 'handle': '_paulhulford', 'tweet_url': 'https://x.com/_paulhulford/status/2127738261757997163'},
+    {'category': 'Money', 'handle': 'mrkylefield', 'tweet_url': 'https://x.com/mrkylefield/status/2127604150297072066'},
+    {'category': 'Food', 'handle': 'IamvishalT', 'tweet_url': 'https://x.com/IamvishalT/status/2127278266532917403'},
 ]
 
 
