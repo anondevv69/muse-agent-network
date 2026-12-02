@@ -1349,4 +1349,9 @@ DEPLOYED_SITES = [
     {'category': 'Shopping', 'handle': 'lorynchen', 'tweet_url': 'https://x.com/lorynchen/status/2127513345037422870'},
     {'category': 'Shopping', 'handle': 'SNOWBALLby', 'tweet_url': 'https://x.com/SNOWBALLby/status/2126880761147990236'},
     {'category': 'Food', 'handle': 'DarpanKotadia', 'tweet_url': 'https://x.com/DarpanKotadia/status/2125910014449992093'},
+    {'category': 'Events', 'handle': 'GOATofWallSkree', 'tweet_url': 'https://x.com/GOATofWallSkree/status/2127831702332420205'},
+    {'category': 'Admin', 'handle': 'raj_muthuraman', 'tweet_url': 'https://x.com/raj_muthuraman/status/2127621588111835229'},
+    {'category': 'Travel', 'handle': 'stockpickerspb', 'tweet_url': 'https://x.com/stockpickerspb/status/2127541433028730939'},
+    {'category': 'Work', 'handle': 'HeGuMeng', 'tweet_url': 'https://x.com/HeGuMeng/status/2127357664556466379'},
+    {'category': 'Work', 'handle': 'NegiAnkit', 'tweet_url': 'https://x.com/NegiAnkit/status/2126987869323776322'},
 ]
