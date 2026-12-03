@@ -1359,4 +1359,6 @@ DEPLOYED_SITES = [
     {'category': 'Travel', 'handle': 'stockpickerspb', 'tweet_url': 'https://x.com/stockpickerspb/status/2127541433028730939'},
     {'category': 'Work', 'handle': 'HeGuMeng', 'tweet_url': 'https://x.com/HeGuMeng/status/2127357664556466379'},
     {'category': 'Work', 'handle': 'NegiAnkit', 'tweet_url': 'https://x.com/NegiAnkit/status/2126987869323776322'},
+    {'category': 'Work', 'handle': 'Bhargavis24', 'tweet_url': 'https://x.com/Bhargavis24/status/2128303138549440532'},
+    {'category': 'Work', 'handle': 'JJ3349', 'tweet_url': 'https://x.com/JJ3349/status/2128296585310130634'},
 ]
