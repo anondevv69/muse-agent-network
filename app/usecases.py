@@ -1124,6 +1124,8 @@ USECASE_TWEETS = [
     {'category': 'Travel', 'handle': 'k_mahadevan', 'tweet_url': 'https://x.com/k_mahadevan/status/2128338371424706639'},
     {'category': 'Work', 'handle': 'EricWangclaude', 'tweet_url': 'https://x.com/EricWangclaude/status/2126484209476977129'},
     {'category': 'Money', 'handle': 'dongossen', 'tweet_url': 'https://x.com/dongossen/status/2110469696763953222'},
+    {'category': 'Travel', 'handle': 'MikeLuchen', 'tweet_url': 'https://x.com/MikeLuchen/status/2127986760135135502'},
+    {'category': 'Events', 'handle': 'dadsweb67', 'tweet_url': 'https://x.com/dadsweb67/status/2128051188902084933'},
 ]
 
 
