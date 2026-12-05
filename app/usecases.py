@@ -1128,6 +1128,19 @@ USECASE_TWEETS = [
     {'category': 'Events', 'handle': 'dadsweb67', 'tweet_url': 'https://x.com/dadsweb67/status/2128051188902084933'},
     {'category': 'Events', 'handle': '_paulhulford', 'tweet_url': 'https://x.com/_paulhulford/status/2128858649422426135'},
     {'category': 'Money', 'handle': 'BrandonTidd', 'tweet_url': 'https://x.com/BrandonTidd/status/2128727714404114929'},
+    {'category': 'Work', 'handle': 'HeGuMeng', 'tweet_url': 'https://x.com/HeGuMeng/status/2128876527475433748'},
+    {'category': 'Admin', 'handle': 'steetsofantiqu', 'tweet_url': 'https://x.com/steetsofantiqu/status/2127966025366818953'},
+    {'category': 'Setup', 'handle': 'georgegonsalves', 'tweet_url': 'https://x.com/georgegonsalves/status/2128991920011051060'},
+    {'category': 'Travel', 'handle': 'JakeBrennan', 'tweet_url': 'https://x.com/JakeBrennan/status/2128481157002764315'},
+    {'category': 'Travel', 'handle': 'jamesborow', 'tweet_url': 'https://x.com/jamesborow/status/2128132026001449377'},
+    {'category': 'Money', 'handle': 'kylebrussell', 'tweet_url': 'https://x.com/kylebrussell/status/2127751028002324556'},
+    {'category': 'Admin', 'handle': 'jayt0wn', 'tweet_url': 'https://x.com/jayt0wn/status/2127374502885601301'},
+    {'category': 'Food', 'handle': 'SethRose', 'tweet_url': 'https://x.com/SethRose/status/2118142566006149270'},
+    {'category': 'Money', 'handle': 'atibhi_a', 'tweet_url': 'https://x.com/atibhi_a/status/2128828607001887154'},
+    {'category': 'Money', 'handle': 'MikeCjunior', 'tweet_url': 'https://x.com/MikeCjunior/status/2128691081805701213'},
+    {'category': 'Work', 'handle': 'GrinchyGrinch1', 'tweet_url': 'https://x.com/GrinchyGrinch1/status/2127966011882778624'},
+    {'category': 'Work', 'handle': 'daring_chris', 'tweet_url': 'https://x.com/daring_chris/status/2128164090531119270'},
+    {'category': 'Goals', 'handle': 'AlexanderMcCoy_', 'tweet_url': 'https://x.com/AlexanderMcCoy_/status/2128051391928299583'},
 ]
 
 
