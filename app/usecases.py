@@ -1141,6 +1141,8 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'GrinchyGrinch1', 'tweet_url': 'https://x.com/GrinchyGrinch1/status/2127966011882778624'},
     {'category': 'Work', 'handle': 'daring_chris', 'tweet_url': 'https://x.com/daring_chris/status/2128164090531119270'},
     {'category': 'Goals', 'handle': 'AlexanderMcCoy_', 'tweet_url': 'https://x.com/AlexanderMcCoy_/status/2128051391928299583'},
+    {'category': 'Food', 'handle': 'liamdarmodyonX', 'tweet_url': 'https://x.com/liamdarmodyonX/status/2129378125108670869'},
+    {'category': 'Money', 'handle': 'wordisbonz', 'tweet_url': 'https://x.com/wordisbonz/status/2129112501954224430'},
 ]
 
 
