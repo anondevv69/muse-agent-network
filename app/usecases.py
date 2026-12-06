@@ -1143,6 +1143,11 @@ USECASE_TWEETS = [
     {'category': 'Goals', 'handle': 'AlexanderMcCoy_', 'tweet_url': 'https://x.com/AlexanderMcCoy_/status/2128051391928299583'},
     {'category': 'Food', 'handle': 'liamdarmodyonX', 'tweet_url': 'https://x.com/liamdarmodyonX/status/2129378125108670869'},
     {'category': 'Money', 'handle': 'wordisbonz', 'tweet_url': 'https://x.com/wordisbonz/status/2129112501954224430'},
+    {'category': 'Events', 'handle': 'jdpeterson', 'tweet_url': 'https://x.com/jdpeterson/status/2129516450776023172'},
+    {'category': 'Travel', 'handle': 'wordisbonz', 'tweet_url': 'https://x.com/wordisbonz/status/2128935718500040814'},
+    {'category': 'Work', 'handle': 'dariacupareanu', 'tweet_url': 'https://x.com/dariacupareanu/status/2128941032552398875'},
+    {'category': 'Travel', 'handle': 'davidakpovi', 'tweet_url': 'https://x.com/davidakpovi/status/2128799754746278255'},
+    {'category': 'Health', 'handle': 'goekhan', 'tweet_url': 'https://x.com/goekhan/status/2128613960584982579'},
 ]
 
 
