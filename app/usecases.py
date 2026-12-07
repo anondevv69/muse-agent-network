@@ -1148,6 +1148,12 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'dariacupareanu', 'tweet_url': 'https://x.com/dariacupareanu/status/2128941032552398875'},
     {'category': 'Travel', 'handle': 'davidakpovi', 'tweet_url': 'https://x.com/davidakpovi/status/2128799754746278255'},
     {'category': 'Health', 'handle': 'goekhan', 'tweet_url': 'https://x.com/goekhan/status/2128613960584982579'},
+    {'category': 'Food', 'handle': 'CollapseContext', 'tweet_url': 'https://x.com/CollapseContext/status/2129406376786932119'},
+    {'category': 'Admin', 'handle': 'georgeregnery', 'tweet_url': 'https://x.com/georgeregnery/status/2128992590879961139'},
+    {'category': 'Work', 'handle': 'ChrisTwiggsPM', 'tweet_url': 'https://x.com/ChrisTwiggsPM/status/2129212226200330611'},
+    {'category': 'Work', 'handle': 'ChrisTwiggsPM', 'tweet_url': 'https://x.com/ChrisTwiggsPM/status/2129060308773670960'},
+    {'category': 'Work', 'handle': 'ChrisTwiggsPM', 'tweet_url': 'https://x.com/ChrisTwiggsPM/status/2125689944492396687'},
+    {'category': 'Money', 'handle': '0xKAVI01', 'tweet_url': 'https://x.com/0xKAVI01/status/2127468808579272889'},
 ]
 
 
