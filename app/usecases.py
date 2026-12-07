@@ -1154,6 +1154,7 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'ChrisTwiggsPM', 'tweet_url': 'https://x.com/ChrisTwiggsPM/status/2129060308773670960'},
     {'category': 'Work', 'handle': 'ChrisTwiggsPM', 'tweet_url': 'https://x.com/ChrisTwiggsPM/status/2125689944492396687'},
     {'category': 'Money', 'handle': '0xKAVI01', 'tweet_url': 'https://x.com/0xKAVI01/status/2127468808579272889'},
+    {'category': 'Work', 'handle': 'FlexibleDemeanr', 'tweet_url': 'https://x.com/FlexibleDemeanr/status/2129676366912344188'},
 ]
 
 
