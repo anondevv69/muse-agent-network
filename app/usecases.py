@@ -1162,6 +1162,20 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'wildburrit0', 'tweet_url': 'https://x.com/wildburrit0/status/2129949911012352207'},
     {'category': 'Admin', 'handle': 'pyteal_nerd', 'tweet_url': 'https://x.com/pyteal_nerd/status/2129763524767609135'},
     {'category': 'Work', 'handle': 'bangmiXBT', 'tweet_url': 'https://x.com/bangmiXBT/status/2129097041639739392'},
+    {'category': 'Travel', 'handle': 'BrianSm84452921', 'tweet_url': 'https://x.com/BrianSm84452921/status/2130291055413100796'},
+    {'category': 'Money', 'handle': 'Joshexplains', 'tweet_url': 'https://x.com/Joshexplains/status/2130077190012469266'},
+    {'category': 'Money', 'handle': 'scotwingo', 'tweet_url': 'https://x.com/scotwingo/status/2129972247314169897'},
+    {'category': 'Work', 'handle': 'JoeMaami', 'tweet_url': 'https://x.com/JoeMaami/status/2129704948451656138'},
+    {'category': 'Admin', 'handle': 'L0G1STX', 'tweet_url': 'https://x.com/L0G1STX/status/2129375028819202554'},
+    {'category': 'Work', 'handle': '2logics', 'tweet_url': 'https://x.com/2logics/status/2130293840976261430'},
+    {'category': 'Work', 'handle': 'DarioDario_Labs', 'tweet_url': 'https://x.com/DarioDario_Labs/status/2130286813503795377'},
+    {'category': 'Goals', 'handle': 'meng_shengyu', 'tweet_url': 'https://x.com/meng_shengyu/status/2130285263700291593'},
+    {'category': 'Goals', 'handle': 'rayanxai', 'tweet_url': 'https://x.com/rayanxai/status/2130272722475487457'},
+    {'category': 'Admin', 'handle': 'SeijinJung', 'tweet_url': 'https://x.com/SeijinJung/status/2112781723343970707'},
+    {'category': 'Work', 'handle': 'rich_compass', 'tweet_url': 'https://x.com/rich_compass/status/2107340505075876274'},
+    {'category': 'Travel', 'handle': 'Chris_M0rrow', 'tweet_url': 'https://x.com/Chris_M0rrow/status/2130288736629891190'},
+    {'category': 'Travel', 'handle': 'Onaschun', 'tweet_url': 'https://x.com/Onaschun/status/2130210882617852228'},
+    {'category': 'Admin', 'handle': 'nvandewetering', 'tweet_url': 'https://x.com/nvandewetering/status/2130036121929465963'},
 ]
 
 
