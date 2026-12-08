@@ -1155,6 +1155,13 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'ChrisTwiggsPM', 'tweet_url': 'https://x.com/ChrisTwiggsPM/status/2125689944492396687'},
     {'category': 'Money', 'handle': '0xKAVI01', 'tweet_url': 'https://x.com/0xKAVI01/status/2127468808579272889'},
     {'category': 'Work', 'handle': 'FlexibleDemeanr', 'tweet_url': 'https://x.com/FlexibleDemeanr/status/2129676366912344188'},
+    {'category': 'Setup', 'handle': 'djwebster76', 'tweet_url': 'https://x.com/djwebster76/status/2130114161440444782'},
+    {'category': 'Work', 'handle': 'rossjames_1', 'tweet_url': 'https://x.com/rossjames_1/status/2129472001113268224'},
+    {'category': 'Money', 'handle': 'KyleField15', 'tweet_url': 'https://x.com/KyleField15/status/2127171942503067648'},
+    {'category': 'Events', 'handle': 'goatofwallst', 'tweet_url': 'https://x.com/goatofwallst/status/2127503761960255488'},
+    {'category': 'Work', 'handle': 'wildburrit0', 'tweet_url': 'https://x.com/wildburrit0/status/2129949911012352207'},
+    {'category': 'Admin', 'handle': 'pyteal_nerd', 'tweet_url': 'https://x.com/pyteal_nerd/status/2129763524767609135'},
+    {'category': 'Work', 'handle': 'bangmiXBT', 'tweet_url': 'https://x.com/bangmiXBT/status/2129097041639739392'},
 ]
 
 
