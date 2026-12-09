@@ -1176,6 +1176,9 @@ USECASE_TWEETS = [
     {'category': 'Travel', 'handle': 'Chris_M0rrow', 'tweet_url': 'https://x.com/Chris_M0rrow/status/2130288736629891190'},
     {'category': 'Travel', 'handle': 'Onaschun', 'tweet_url': 'https://x.com/Onaschun/status/2130210882617852228'},
     {'category': 'Admin', 'handle': 'nvandewetering', 'tweet_url': 'https://x.com/nvandewetering/status/2130036121929465963'},
+    {'category': 'Admin', 'handle': 'BrandonTidd', 'tweet_url': 'https://x.com/BrandonTidd/status/2130477492532310170'},
+    {'category': 'Admin', 'handle': 'jason_bergman', 'tweet_url': 'https://x.com/jason_bergman/status/2130416530944901350'},
+    {'category': 'Work', 'handle': 'josephwilkerson', 'tweet_url': 'https://x.com/josephwilkerson/status/2130126166937751856'},
 ]
 
 
