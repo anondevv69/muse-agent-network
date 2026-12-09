@@ -1179,6 +1179,18 @@ USECASE_TWEETS = [
     {'category': 'Admin', 'handle': 'BrandonTidd', 'tweet_url': 'https://x.com/BrandonTidd/status/2130477492532310170'},
     {'category': 'Admin', 'handle': 'jason_bergman', 'tweet_url': 'https://x.com/jason_bergman/status/2130416530944901350'},
     {'category': 'Work', 'handle': 'josephwilkerson', 'tweet_url': 'https://x.com/josephwilkerson/status/2130126166937751856'},
+    {'category': 'Shopping', 'handle': 'W8in4AI', 'tweet_url': 'https://x.com/W8in4AI/status/2130488022130889030'},
+    {'category': 'Work', 'handle': 'digigeek', 'tweet_url': 'https://x.com/digigeek/status/2130649779562586122'},
+    {'category': 'Health', 'handle': 'xtbot', 'tweet_url': 'https://x.com/xtbot/status/2130516016748769519'},
+    {'category': 'Health', 'handle': 'Timothy_Laurent', 'tweet_url': 'https://x.com/Timothy_Laurent/status/2130399468939784243'},
+    {'category': 'Work', 'handle': 'the_real_Mills', 'tweet_url': 'https://x.com/the_real_Mills/status/2130377142142930953'},
+    {'category': 'Work', 'handle': 'thinkscientist', 'tweet_url': 'https://x.com/thinkscientist/status/2130289851122184253'},
+    {'category': 'Work', 'handle': 'MinimalLifist', 'tweet_url': 'https://x.com/MinimalLifist/status/2130481593378828611'},
+    {'category': 'Admin', 'handle': 'toby_sgn', 'tweet_url': 'https://x.com/toby_sgn/status/2130314858444869710'},
+    {'category': 'Admin', 'handle': 'OwensDomains', 'tweet_url': 'https://x.com/OwensDomains/status/2130240455329644623'},
+    {'category': 'Work', 'handle': 'XiaTianvhrt', 'tweet_url': 'https://x.com/XiaTianvhrt/status/2130148562277384555'},
+    {'category': 'Shopping', 'handle': 'Shahryar', 'tweet_url': 'https://x.com/Shahryar/status/2129799390990565878'},
+    {'category': 'Work', 'handle': 'gambrill', 'tweet_url': 'https://x.com/gambrill/status/2130651868845969824'},
 ]
 
 
