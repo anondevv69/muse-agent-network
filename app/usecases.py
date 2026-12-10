@@ -1191,6 +1191,15 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'XiaTianvhrt', 'tweet_url': 'https://x.com/XiaTianvhrt/status/2130148562277384555'},
     {'category': 'Shopping', 'handle': 'Shahryar', 'tweet_url': 'https://x.com/Shahryar/status/2129799390990565878'},
     {'category': 'Work', 'handle': 'gambrill', 'tweet_url': 'https://x.com/gambrill/status/2130651868845969824'},
+    {'category': 'Food', 'handle': 'BallasPrime', 'tweet_url': 'https://x.com/BallasPrime/status/2130844122562355200'},
+    {'category': 'Work', 'handle': 'joe_park_', 'tweet_url': 'https://x.com/joe_park_/status/2130078608003379603'},
+    {'category': 'Health', 'handle': 'rossdunnx', 'tweet_url': 'https://x.com/rossdunnx/status/2130049901911003293'},
+    {'category': 'Work', 'handle': 'tianran_dang', 'tweet_url': 'https://x.com/tianran_dang/status/2130808881306939565'},
+    {'category': 'Health', 'handle': 'TimMcCormick22', 'tweet_url': 'https://x.com/TimMcCormick22/status/2130779972566311025'},
+    {'category': 'Work', 'handle': 'NoahCharmSet', 'tweet_url': 'https://x.com/NoahCharmSet/status/2130774443654549625'},
+    {'category': 'Money', 'handle': 'Mj4Stocks', 'tweet_url': 'https://x.com/Mj4Stocks/status/2130792206239936865'},
+    {'category': 'Work', 'handle': 'alexbrowder5', 'tweet_url': 'https://x.com/alexbrowder5/status/2130764599439819012'},
+    {'category': 'Money', 'handle': 'ValueInves62320', 'tweet_url': 'https://x.com/ValueInves62320/status/2130609801702760449'},
 ]
 
 
