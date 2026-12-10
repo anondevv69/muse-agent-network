@@ -1200,6 +1200,10 @@ USECASE_TWEETS = [
     {'category': 'Money', 'handle': 'Mj4Stocks', 'tweet_url': 'https://x.com/Mj4Stocks/status/2130792206239936865'},
     {'category': 'Work', 'handle': 'alexbrowder5', 'tweet_url': 'https://x.com/alexbrowder5/status/2130764599439819012'},
     {'category': 'Money', 'handle': 'ValueInves62320', 'tweet_url': 'https://x.com/ValueInves62320/status/2130609801702760449'},
+    {'category': 'Work', 'handle': 'SimonTebor', 'tweet_url': 'https://x.com/SimonTebor/status/2130439617623314853'},
+    {'category': 'Setup', 'handle': 'wgreklek', 'tweet_url': 'https://x.com/wgreklek/status/2130705573272256937'},
+    {'category': 'Work', 'handle': 'TxGreytiger', 'tweet_url': 'https://x.com/TxGreytiger/status/2130996378457329840'},
+    {'category': 'Work', 'handle': 'ContestAlert_US', 'tweet_url': 'https://x.com/ContestAlert_US/status/2130806483759849593'},
 ]
 
 
