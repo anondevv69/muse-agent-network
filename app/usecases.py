@@ -1204,6 +1204,13 @@ USECASE_TWEETS = [
     {'category': 'Setup', 'handle': 'wgreklek', 'tweet_url': 'https://x.com/wgreklek/status/2130705573272256937'},
     {'category': 'Work', 'handle': 'TxGreytiger', 'tweet_url': 'https://x.com/TxGreytiger/status/2130996378457329840'},
     {'category': 'Work', 'handle': 'ContestAlert_US', 'tweet_url': 'https://x.com/ContestAlert_US/status/2130806483759849593'},
+    {'category': 'Work', 'handle': 'adamwrites', 'tweet_url': 'https://x.com/adamwrites/status/2131199661807362204'},
+    {'category': 'Money', 'handle': 'stazmartinez', 'tweet_url': 'https://x.com/stazmartinez/status/2131167493834076658'},
+    {'category': 'Work', 'handle': 'oilersbluesky', 'tweet_url': 'https://x.com/oilersbluesky/status/2131097392233541867'},
+    {'category': 'Work', 'handle': 'sh3innly', 'tweet_url': 'https://x.com/sh3innly/status/2131045666017435799'},
+    {'category': 'Setup', 'handle': 'daria_ghe', 'tweet_url': 'https://x.com/daria_ghe/status/2128859648740466958'},
+    {'category': 'Events', 'handle': 'shane_wrighton', 'tweet_url': 'https://x.com/shane_wrighton/status/2130710718672744581'},
+    {'category': 'Setup', 'handle': 'warriorwaypoint', 'tweet_url': 'https://x.com/warriorwaypoint/status/2130809384326287504'},
 ]
 
 
