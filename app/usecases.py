@@ -1211,6 +1211,8 @@ USECASE_TWEETS = [
     {'category': 'Setup', 'handle': 'daria_ghe', 'tweet_url': 'https://x.com/daria_ghe/status/2128859648740466958'},
     {'category': 'Events', 'handle': 'shane_wrighton', 'tweet_url': 'https://x.com/shane_wrighton/status/2130710718672744581'},
     {'category': 'Setup', 'handle': 'warriorwaypoint', 'tweet_url': 'https://x.com/warriorwaypoint/status/2130809384326287504'},
+    {'category': 'Work', 'handle': 'sh3innly', 'tweet_url': 'https://x.com/sh3innly/status/2131077053189411221'},
+    {'category': 'Shopping', 'handle': 'Jwi1bv', 'tweet_url': 'https://x.com/Jwi1bv/status/2131068523590062117'},
 ]
 
 
