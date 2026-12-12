@@ -1213,6 +1213,9 @@ USECASE_TWEETS = [
     {'category': 'Setup', 'handle': 'warriorwaypoint', 'tweet_url': 'https://x.com/warriorwaypoint/status/2130809384326287504'},
     {'category': 'Work', 'handle': 'sh3innly', 'tweet_url': 'https://x.com/sh3innly/status/2131077053189411221'},
     {'category': 'Shopping', 'handle': 'Jwi1bv', 'tweet_url': 'https://x.com/Jwi1bv/status/2131068523590062117'},
+    {'category': 'Setup', 'handle': 'AimanFarooq', 'tweet_url': 'https://x.com/AimanFarooq/status/2131460499909054693'},
+    {'category': 'Admin', 'handle': 'friedricekitten', 'tweet_url': 'https://x.com/friedricekitten/status/2131420177170661817'},
+    {'category': 'Work', 'handle': 'bestmenspod', 'tweet_url': 'https://x.com/bestmenspod/status/2131371226341732753'},
 ]
 
 
