@@ -1229,7 +1229,12 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'BrianOSullivan', 'tweet_url': 'https://x.com/BrianOSullivan/status/2130639144035205243'},
     {'category': 'Work', 'handle': 'Boden', 'tweet_url': 'https://x.com/Boden/status/2130369877606101471'},
     {'category': 'Admin', 'handle': 'scotwingo', 'tweet_url': 'https://x.com/scotwingo/status/2129384756102938475'},
-    {'category': 'Admin', 'handle': 'RealOpenArmy', 'tweet_url': 'https://x.com/RealOpenArmy/status/2131916347009589585'},
+    {'category': 'Admin', 'handle': 'RealOpenArmy', 'tweet_url': 'https://x.com/RealOpenArmy/status/2131916347009589585'},    {'category': 'Money', 'handle': 'Yairsavlevi', 'tweet_url': 'https://x.com/Yairsavlevi/status/2132102414593675557'},
+    {'category': 'Money', 'handle': 'UptownSpaceman', 'tweet_url': 'https://x.com/UptownSpaceman/status/2132094674797998276'},
+    {'category': 'Travel', 'handle': 'KevinFox1959176', 'tweet_url': 'https://x.com/KevinFox1959176/status/2132084683211157713'},
+    {'category': 'Food', 'handle': 'now_I_learn', 'tweet_url': 'https://x.com/now_I_learn/status/2132079559453593683'},
+    {'category': 'Work', 'handle': 'ZHOUZELIANG', 'tweet_url': 'https://x.com/ZHOUZELIANG/status/2132069656815104398'},
+    {'category': 'Money', 'handle': 'Deenobrown123', 'tweet_url': 'https://x.com/Deenobrown123/status/2131617139782295620'},
 ]
 
 
