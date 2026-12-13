@@ -1216,6 +1216,20 @@ USECASE_TWEETS = [
     {'category': 'Setup', 'handle': 'AimanFarooq', 'tweet_url': 'https://x.com/AimanFarooq/status/2131460499909054693'},
     {'category': 'Admin', 'handle': 'friedricekitten', 'tweet_url': 'https://x.com/friedricekitten/status/2131420177170661817'},
     {'category': 'Work', 'handle': 'bestmenspod', 'tweet_url': 'https://x.com/bestmenspod/status/2131371226341732753'},
+    {'category': 'Money', 'handle': 'LaymanInvesting', 'tweet_url': 'https://x.com/LaymanInvesting/status/2131848548717871632'},
+    {'category': 'Travel', 'handle': 'Liam_Nolan', 'tweet_url': 'https://x.com/Liam_Nolan/status/2131583749972119955'},
+    {'category': 'Work', 'handle': 'BlessingEjeh', 'tweet_url': 'https://x.com/BlessingEjeh/status/2131568749790921100'},
+    {'category': 'Work', 'handle': 'FernandoMtz', 'tweet_url': 'https://x.com/FernandoMtz/status/2131509884238025015'},
+    {'category': 'Money', 'handle': 'Daniel_Kim', 'tweet_url': 'https://x.com/Daniel_Kim/status/2131249745118564450'},
+    {'category': 'Work', 'handle': 'sh3innly', 'tweet_url': 'https://x.com/sh3innly/status/2131229148970864918'},
+    {'category': 'Admin', 'handle': 'OmarFarouk', 'tweet_url': 'https://x.com/OmarFarouk/status/2131019319389339800'},
+    {'category': 'Food', 'handle': 'dougd', 'tweet_url': 'https://x.com/dougd/status/2130986543029592501'},
+    {'category': 'Admin', 'handle': 'SydneyPark', 'tweet_url': 'https://x.com/SydneyPark/status/2130899694325624878'},
+    {'category': 'Travel', 'handle': 'W8in4AI', 'tweet_url': 'https://x.com/W8in4AI/status/2130704047712469261'},
+    {'category': 'Work', 'handle': 'BrianOSullivan', 'tweet_url': 'https://x.com/BrianOSullivan/status/2130639144035205243'},
+    {'category': 'Work', 'handle': 'Boden', 'tweet_url': 'https://x.com/Boden/status/2130369877606101471'},
+    {'category': 'Admin', 'handle': 'scotwingo', 'tweet_url': 'https://x.com/scotwingo/status/2129384756102938475'},
+    {'category': 'Admin', 'handle': 'RealOpenArmy', 'tweet_url': 'https://x.com/RealOpenArmy/status/2131916347009589585'},
 ]
 
 
