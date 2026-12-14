@@ -1235,6 +1235,9 @@ USECASE_TWEETS = [
     {'category': 'Food', 'handle': 'now_I_learn', 'tweet_url': 'https://x.com/now_I_learn/status/2132079559453593683'},
     {'category': 'Work', 'handle': 'ZHOUZELIANG', 'tweet_url': 'https://x.com/ZHOUZELIANG/status/2132069656815104398'},
     {'category': 'Money', 'handle': 'Deenobrown123', 'tweet_url': 'https://x.com/Deenobrown123/status/2131617139782295620'},
+    {'category': 'Work', 'handle': 'MrQuiyst', 'tweet_url': 'https://x.com/MrQuiyst/status/2132207715305005106'},
+    {'category': 'Admin', 'handle': 'katienotopoulos', 'tweet_url': 'https://x.com/katienotopoulos/status/2132268626724184403'},
+    {'category': 'Food', 'handle': 'BlazeDrinkwine', 'tweet_url': 'https://x.com/BlazeDrinkwine/status/2132160249658270011'},
 ]
 
 
