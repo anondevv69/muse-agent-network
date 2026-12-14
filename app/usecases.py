@@ -1238,6 +1238,8 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'MrQuiyst', 'tweet_url': 'https://x.com/MrQuiyst/status/2132207715305005106'},
     {'category': 'Admin', 'handle': 'katienotopoulos', 'tweet_url': 'https://x.com/katienotopoulos/status/2132268626724184403'},
     {'category': 'Food', 'handle': 'BlazeDrinkwine', 'tweet_url': 'https://x.com/BlazeDrinkwine/status/2132160249658270011'},
+    {'category': 'Setup', 'handle': 'Trucker_Chris02', 'tweet_url': 'https://x.com/Trucker_Chris02/status/2132443453816799594'},
+    {'category': 'Events', 'handle': 'seanfgates', 'tweet_url': 'https://x.com/seanfgates/status/2131423142073569303'},
 ]
 
 
