@@ -1249,6 +1249,11 @@ USECASE_TWEETS = [
     {'category': 'Admin', 'handle': 'theaaron', 'tweet_url': 'https://x.com/theaaron/status/2132650143027736808'},
     {'category': 'Money', 'handle': 'palmtreeist', 'tweet_url': 'https://x.com/palmtreeist/status/2132271856019534123'},
     {'category': 'Money', 'handle': 'labubu_trader', 'tweet_url': 'https://x.com/labubu_trader/status/2132276715896672542'},
+    {'category': 'Work', 'handle': 'LaymansSeminary', 'tweet_url': 'https://x.com/LaymansSeminary/status/2131716997037654387'},
+    {'category': 'Work', 'handle': 'PersonalRa25', 'tweet_url': 'https://x.com/PersonalRa25/status/2132210278771064900'},
+    {'category': 'Work', 'handle': 'Viluca94', 'tweet_url': 'https://x.com/Viluca94/status/2130220364693164323'},
+    {'category': 'Money', 'handle': 'felix404idk', 'tweet_url': 'https://x.com/felix404idk/status/2131023422352470019'},
+    {'category': 'Admin', 'handle': 'MyMuseDidThat', 'tweet_url': 'https://x.com/MyMuseDidThat/status/2132706376778690597'},
 ]
 
 
