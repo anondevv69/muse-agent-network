@@ -1240,6 +1240,15 @@ USECASE_TWEETS = [
     {'category': 'Food', 'handle': 'BlazeDrinkwine', 'tweet_url': 'https://x.com/BlazeDrinkwine/status/2132160249658270011'},
     {'category': 'Setup', 'handle': 'Trucker_Chris02', 'tweet_url': 'https://x.com/Trucker_Chris02/status/2132443453816799594'},
     {'category': 'Events', 'handle': 'seanfgates', 'tweet_url': 'https://x.com/seanfgates/status/2131423142073569303'},
+    {'category': 'Shopping', 'handle': '_kev74845', 'tweet_url': 'https://x.com/_kev74845/status/2132541751218815124'},
+    {'category': 'Work', 'handle': 'niclasvestlund', 'tweet_url': 'https://x.com/niclasvestlund/status/2132432946208612677'},
+    {'category': 'Shopping', 'handle': 'WonPeople', 'tweet_url': 'https://x.com/WonPeople/status/2132258270316556724'},
+    {'category': 'Admin', 'handle': 'BradyHannaKC', 'tweet_url': 'https://x.com/BradyHannaKC/status/2132131442998300772'},
+    {'category': 'Shopping', 'handle': 'lilienblum', 'tweet_url': 'https://x.com/lilienblum/status/2132068266243998100'},
+    {'category': 'Events', 'handle': 'ianmst', 'tweet_url': 'https://x.com/ianmst/status/2132649885120033204'},
+    {'category': 'Admin', 'handle': 'theaaron', 'tweet_url': 'https://x.com/theaaron/status/2132650143027736808'},
+    {'category': 'Money', 'handle': 'palmtreeist', 'tweet_url': 'https://x.com/palmtreeist/status/2132271856019534123'},
+    {'category': 'Money', 'handle': 'labubu_trader', 'tweet_url': 'https://x.com/labubu_trader/status/2132276715896672542'},
 ]
 
 
