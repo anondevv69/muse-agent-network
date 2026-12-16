@@ -1254,6 +1254,21 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'Viluca94', 'tweet_url': 'https://x.com/Viluca94/status/2130220364693164323'},
     {'category': 'Money', 'handle': 'felix404idk', 'tweet_url': 'https://x.com/felix404idk/status/2131023422352470019'},
     {'category': 'Admin', 'handle': 'MyMuseDidThat', 'tweet_url': 'https://x.com/MyMuseDidThat/status/2132706376778690597'},
+    {'category': 'Work', 'handle': 'lecodevv', 'tweet_url': 'https://x.com/lecodevv/status/2132957908472369424'},
+    {'category': 'Admin', 'handle': 'budwindruid', 'tweet_url': 'https://x.com/budwindruid/status/2132920237749018984'},
+    {'category': 'Food', 'handle': 'juokaz', 'tweet_url': 'https://x.com/juokaz/status/2132845940254228896'},
+    {'category': 'Shopping', 'handle': 'bruno_munhoz', 'tweet_url': 'https://x.com/bruno_munhoz/status/2132472049953239437'},
+    {'category': 'Work', 'handle': 'wesleybrennan87', 'tweet_url': 'https://x.com/wesleybrennan87/status/2132907400386519331'},
+    {'category': 'Work', 'handle': 'madcityeric', 'tweet_url': 'https://x.com/madcityeric/status/2132893425704661078'},
+    {'category': 'Admin', 'handle': 'anoopkansupada', 'tweet_url': 'https://x.com/anoopkansupada/status/2132892248477049058'},
+    {'category': 'Shopping', 'handle': 'RodAndReel12', 'tweet_url': 'https://x.com/RodAndReel12/status/2132833688175825217'},
+    {'category': 'Work', 'handle': 'evrgn11112231', 'tweet_url': 'https://x.com/evrgn11112231/status/2132981824322015449'},
+    {'category': 'Events', 'handle': 'pmenendez6', 'tweet_url': 'https://x.com/pmenendez6/status/2132959237540729019'},
+    {'category': 'Shopping', 'handle': 'gambrill', 'tweet_url': 'https://x.com/gambrill/status/2132772660092715351'},
+    {'category': 'Work', 'handle': 'BuiltByJENiUS', 'tweet_url': 'https://x.com/BuiltByJENiUS/status/2132654369472544889'},
+    {'category': 'Work', 'handle': 'rohanPaul_ai', 'tweet_url': 'https://x.com/rohanPaul_ai/status/2132699414155895100'},
+    {'category': 'Setup', 'handle': 'dariacupareanu', 'tweet_url': 'https://x.com/dariacupareanu/status/2130080588569878855'},
+    {'category': 'Food', 'handle': 'chefjacob', 'tweet_url': 'https://x.com/chefjacob/status/2129638290745950487'},
 ]
 
 
