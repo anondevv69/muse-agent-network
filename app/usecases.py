@@ -1282,6 +1282,16 @@ USECASE_TWEETS = [
     {'category': 'Food', 'handle': 'salmager', 'tweet_url': 'https://x.com/salmager/status/2135027514724790723'},
     {'category': 'Travel', 'handle': 'stockquits', 'tweet_url': 'https://x.com/stockquits/status/2134719339257528466'},
     {'category': 'Food', 'handle': '_karthik', 'tweet_url': 'https://x.com/_karthik/status/2134643285402784140'},
+    {'category': 'Work', 'handle': 'TopherNOW', 'tweet_url': 'https://x.com/TopherNOW/status/2135727953745228049'},
+    {'category': 'Travel', 'handle': 'francotemarb', 'tweet_url': 'https://x.com/francotemarb/status/2135729696310493497'},
+    {'category': 'Admin', 'handle': 'tabishdoteth', 'tweet_url': 'https://x.com/tabishdoteth/status/2135724997301911967'},
+    {'category': 'Money', 'handle': 'bethbuilds', 'tweet_url': 'https://x.com/bethbuilds/status/2135727856676155551'},
+    {'category': 'Travel', 'handle': 'brandonwrites', 'tweet_url': 'https://x.com/brandonwrites/status/2135420018233880661'},
+    {'category': 'Admin', 'handle': 'brianpm', 'tweet_url': 'https://x.com/brianpm/status/2135134898792943971'},
+    {'category': 'Work', 'handle': 'randrbuilds', 'tweet_url': 'https://x.com/randrbuilds/status/2134411362172338224'},
+    {'category': 'Events', 'handle': 'christinabuilds', 'tweet_url': 'https://x.com/christinabuilds/status/2133998918719394209'},
+    {'category': 'Work', 'handle': 'vigneshbuilds', 'tweet_url': 'https://x.com/vigneshbuilds/status/2134582208035995853'},
+    {'category': 'Shopping', 'handle': 'kristinabuilds', 'tweet_url': 'https://x.com/kristinabuilds/status/2134441451958530348'},
 ]
 
 
