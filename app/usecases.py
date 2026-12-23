@@ -1269,6 +1269,19 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'rohanPaul_ai', 'tweet_url': 'https://x.com/rohanPaul_ai/status/2132699414155895100'},
     {'category': 'Setup', 'handle': 'dariacupareanu', 'tweet_url': 'https://x.com/dariacupareanu/status/2130080588569878855'},
     {'category': 'Food', 'handle': 'chefjacob', 'tweet_url': 'https://x.com/chefjacob/status/2129638290745950487'},
+    {'category': 'Work', 'handle': 'hirenthakore', 'tweet_url': 'https://x.com/hirenthakore/status/2135550324119072972'},
+    {'category': 'Setup', 'handle': 'DadWhoBuilds', 'tweet_url': 'https://x.com/DadWhoBuilds/status/2135087914333643023'},
+    {'category': 'Work', 'handle': 'YesKhush_5', 'tweet_url': 'https://x.com/YesKhush_5/status/2134984985786343708'},
+    {'category': 'Money', 'handle': 'Zay_yyz', 'tweet_url': 'https://x.com/Zay_yyz/status/2134830708765929830'},
+    {'category': 'Shopping', 'handle': 'CompoundCurious', 'tweet_url': 'https://x.com/CompoundCurious/status/2135531209518153843'},
+    {'category': 'Money', 'handle': 'SVTrivo', 'tweet_url': 'https://x.com/SVTrivo/status/2135199267182805026'},
+    {'category': 'Admin', 'handle': 'franklyn_chien', 'tweet_url': 'https://x.com/franklyn_chien/status/2135116539955405044'},
+    {'category': 'Travel', 'handle': 'jtantaro', 'tweet_url': 'https://x.com/jtantaro/status/2135479245790973993'},
+    {'category': 'Work', 'handle': 'JoshyPoshyVR', 'tweet_url': 'https://x.com/JoshyPoshyVR/status/2135033637485629562'},
+    {'category': 'Work', 'handle': 'techie_piyush', 'tweet_url': 'https://x.com/techie_piyush/status/2135448279542575360'},
+    {'category': 'Food', 'handle': 'salmager', 'tweet_url': 'https://x.com/salmager/status/2135027514724790723'},
+    {'category': 'Travel', 'handle': 'stockquits', 'tweet_url': 'https://x.com/stockquits/status/2134719339257528466'},
+    {'category': 'Food', 'handle': '_karthik', 'tweet_url': 'https://x.com/_karthik/status/2134643285402784140'},
 ]
 
 
