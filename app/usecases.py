@@ -1292,6 +1292,8 @@ USECASE_TWEETS = [
     {'category': 'Events', 'handle': 'christinabuilds', 'tweet_url': 'https://x.com/christinabuilds/status/2133998918719394209'},
     {'category': 'Work', 'handle': 'vigneshbuilds', 'tweet_url': 'https://x.com/vigneshbuilds/status/2134582208035995853'},
     {'category': 'Shopping', 'handle': 'kristinabuilds', 'tweet_url': 'https://x.com/kristinabuilds/status/2134441451958530348'},
+    {'category': 'Work', 'handle': 'ChrisCoffee', 'tweet_url': 'https://x.com/ChrisCoffee/status/2135876771807457674'},
+    {'category': 'Work', 'handle': 'NahfidN', 'tweet_url': 'https://x.com/NahfidN/status/2134263616954364065'},
 ]
 
 
