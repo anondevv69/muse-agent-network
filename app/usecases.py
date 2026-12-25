@@ -1297,6 +1297,12 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'elguebardo', 'tweet_url': 'https://x.com/elguebardo/status/2136012430119768159'},
     {'category': 'Shopping', 'handle': 'Santhos82349529', 'tweet_url': 'https://x.com/Santhos82349529/status/2135726851452711202'},
     {'category': 'Health', 'handle': 'emlee08', 'tweet_url': 'https://x.com/emlee08/status/2135754403726442834'},
+    {'category': 'Work', 'handle': '_taleshunter', 'tweet_url': 'https://x.com/_taleshunter/status/2136441644173889670'},
+    {'category': 'Work', 'handle': 'KKy2t', 'tweet_url': 'https://x.com/KKy2t/status/2136431430347497789'},
+    {'category': 'Admin', 'handle': 'devbelowstairs', 'tweet_url': 'https://x.com/devbelowstairs/status/2136201512175239220'},
+    {'category': 'Travel', 'handle': 'Sakshar2303', 'tweet_url': 'https://x.com/Sakshar2303/status/2135906018022588719'},
+    {'category': 'Work', 'handle': 'sanderbuitelaar', 'tweet_url': 'https://x.com/sanderbuitelaar/status/2135753080897749048'},
+    {'category': 'Money', 'handle': 'sphynxmaine', 'tweet_url': 'https://x.com/sphynxmaine/status/2136402208585625990'},
 ]
 
 
