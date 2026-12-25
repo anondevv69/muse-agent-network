@@ -1294,6 +1294,9 @@ USECASE_TWEETS = [
     {'category': 'Shopping', 'handle': 'kristinabuilds', 'tweet_url': 'https://x.com/kristinabuilds/status/2134441451958530348'},
     {'category': 'Work', 'handle': 'ChrisCoffee', 'tweet_url': 'https://x.com/ChrisCoffee/status/2135876771807457674'},
     {'category': 'Work', 'handle': 'NahfidN', 'tweet_url': 'https://x.com/NahfidN/status/2134263616954364065'},
+    {'category': 'Work', 'handle': 'elguebardo', 'tweet_url': 'https://x.com/elguebardo/status/2136012430119768159'},
+    {'category': 'Shopping', 'handle': 'Santhos82349529', 'tweet_url': 'https://x.com/Santhos82349529/status/2135726851452711202'},
+    {'category': 'Health', 'handle': 'emlee08', 'tweet_url': 'https://x.com/emlee08/status/2135754403726442834'},
 ]
 
 
