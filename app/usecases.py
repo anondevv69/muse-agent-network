@@ -1303,6 +1303,8 @@ USECASE_TWEETS = [
     {'category': 'Travel', 'handle': 'Sakshar2303', 'tweet_url': 'https://x.com/Sakshar2303/status/2135906018022588719'},
     {'category': 'Work', 'handle': 'sanderbuitelaar', 'tweet_url': 'https://x.com/sanderbuitelaar/status/2135753080897749048'},
     {'category': 'Money', 'handle': 'sphynxmaine', 'tweet_url': 'https://x.com/sphynxmaine/status/2136402208585625990'},
+    {'category': 'Admin', 'handle': 'Icethatdude', 'tweet_url': 'https://x.com/Icethatdude/status/2136488220020109558'},
+    {'category': 'Admin', 'handle': '0xkaosoi', 'tweet_url': 'https://x.com/0xkaosoi/status/2136136609385095189'},
 ]
 
 
