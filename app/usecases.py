@@ -1305,6 +1305,16 @@ USECASE_TWEETS = [
     {'category': 'Money', 'handle': 'sphynxmaine', 'tweet_url': 'https://x.com/sphynxmaine/status/2136402208585625990'},
     {'category': 'Admin', 'handle': 'Icethatdude', 'tweet_url': 'https://x.com/Icethatdude/status/2136488220020109558'},
     {'category': 'Admin', 'handle': '0xkaosoi', 'tweet_url': 'https://x.com/0xkaosoi/status/2136136609385095189'},
+    {'category': 'Work', 'handle': 'sphynxmaine', 'tweet_url': 'https://x.com/sphynxmaine/status/2136816497809146329'},
+    {'category': 'Setup', 'handle': 'nerfsaksham', 'tweet_url': 'https://x.com/nerfsaksham/status/2136820190096830492'},
+    {'category': 'Shopping', 'handle': 'weesiang', 'tweet_url': 'https://x.com/weesiang/status/2136708778972397957'},
+    {'category': 'Work', 'handle': '_taleshunter', 'tweet_url': 'https://x.com/_taleshunter/status/2136195812552261949'},
+    {'category': 'Admin', 'handle': 'MyMuseDidThat', 'tweet_url': 'https://x.com/MyMuseDidThat/status/2136689946094407922'},
+    {'category': 'Work', 'handle': 'MyMuseDidThat', 'tweet_url': 'https://x.com/MyMuseDidThat/status/2136327991370400252'},
+    {'category': 'Money', 'handle': 'MyMuseDidThat', 'tweet_url': 'https://x.com/MyMuseDidThat/status/2135240876385567044'},
+    {'category': 'Work', 'handle': 'Mr_Ai_Ki', 'tweet_url': 'https://x.com/Mr_Ai_Ki/status/2136103122535682552'},
+    {'category': 'Setup', 'handle': 'onchainnotes_', 'tweet_url': 'https://x.com/onchainnotes_/status/2136818641907622393'},
+    {'category': 'Setup', 'handle': 'VeteranPrepper', 'tweet_url': 'https://x.com/VeteranPrepper/status/2136803478278214113'},
 ]
 
 
