@@ -1315,6 +1315,13 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'Mr_Ai_Ki', 'tweet_url': 'https://x.com/Mr_Ai_Ki/status/2136103122535682552'},
     {'category': 'Setup', 'handle': 'onchainnotes_', 'tweet_url': 'https://x.com/onchainnotes_/status/2136818641907622393'},
     {'category': 'Setup', 'handle': 'VeteranPrepper', 'tweet_url': 'https://x.com/VeteranPrepper/status/2136803478278214113'},
+    {'category': 'Setup', 'handle': 'Algloverand', 'tweet_url': 'https://x.com/Algloverand/status/2136996721213202545'},
+    {'category': 'Events', 'handle': 'TyWagnerUCF', 'tweet_url': 'https://x.com/TyWagnerUCF/status/2136907650612830321'},
+    {'category': 'Money', 'handle': 'gavmastabird', 'tweet_url': 'https://x.com/gavmastabird/status/2136854235501539751'},
+    {'category': 'Shopping', 'handle': 'molly_perco', 'tweet_url': 'https://x.com/molly_perco/status/2136829494295986585'},
+    {'category': 'Money', 'handle': 'salmager', 'tweet_url': 'https://x.com/salmager/status/2136839465721078206'},
+    {'category': 'Work', 'handle': 'tresvestes', 'tweet_url': 'https://x.com/tresvestes/status/2136648413823283422'},
+    {'category': 'Events', 'handle': 'thextheorist_', 'tweet_url': 'https://x.com/thextheorist_/status/2136839466434408487'},
 ]
 
 
