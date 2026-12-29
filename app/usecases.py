@@ -1326,6 +1326,16 @@ USECASE_TWEETS = [
     {'category': 'Events', 'handle': 'nwokeoma_', 'tweet_url': 'https://x.com/nwokeoma_/status/2137681242036556182'},
     {'category': 'Money', 'handle': 'boydc2014', 'tweet_url': 'https://x.com/boydc2014/status/2137421006725935549'},
     {'category': 'Setup', 'handle': '11pmdev', 'tweet_url': 'https://x.com/11pmdev/status/2137469462299218372'},
+    {'category': 'Work', 'handle': 'Jose_2137', 'tweet_url': 'https://x.com/Jose_2137/status/2137595272511504410'},
+    {'category': 'Money', 'handle': 'GEne_2137', 'tweet_url': 'https://x.com/GEne_2137/status/2137764471775055910'},
+    {'category': 'Travel', 'handle': 'ziggy', 'tweet_url': 'https://x.com/ziggy/status/2137689503934685402'},
+    {'category': 'Work', 'handle': 'DJbenny', 'tweet_url': 'https://x.com/DJbenny/status/2137660883778281888'},
+    {'category': 'Work', 'handle': 'csamsof', 'tweet_url': 'https://x.com/csamsof/status/2137635263593505154'},
+    {'category': 'Work', 'handle': 'chii_meta', 'tweet_url': 'https://x.com/chii_meta/status/2137576676477051185'},
+    {'category': 'Travel', 'handle': 'nevergoingbckag', 'tweet_url': 'https://x.com/nevergoingbckag/status/2137714894875365654'},
+    {'category': 'Health', 'handle': '0xAMargheriti', 'tweet_url': 'https://x.com/0xAMargheriti/status/2137655601312223485'},
+    {'category': 'Work', 'handle': 'eldee', 'tweet_url': 'https://x.com/eldee/status/2136786532514103348'},
+    {'category': 'Admin', 'handle': 'realcaffettino', 'tweet_url': 'https://x.com/realcaffettino/status/2137644669811011947'},
 ]
 
 
