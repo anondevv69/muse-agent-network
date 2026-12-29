@@ -1322,6 +1322,10 @@ USECASE_TWEETS = [
     {'category': 'Money', 'handle': 'salmager', 'tweet_url': 'https://x.com/salmager/status/2136839465721078206'},
     {'category': 'Work', 'handle': 'tresvestes', 'tweet_url': 'https://x.com/tresvestes/status/2136648413823283422'},
     {'category': 'Events', 'handle': 'thextheorist_', 'tweet_url': 'https://x.com/thextheorist_/status/2136839466434408487'},
+    {'category': 'Admin', 'handle': 'BokmanDavid', 'tweet_url': 'https://x.com/BokmanDavid/status/2137725203010527301'},
+    {'category': 'Events', 'handle': 'nwokeoma_', 'tweet_url': 'https://x.com/nwokeoma_/status/2137681242036556182'},
+    {'category': 'Money', 'handle': 'boydc2014', 'tweet_url': 'https://x.com/boydc2014/status/2137421006725935549'},
+    {'category': 'Setup', 'handle': '11pmdev', 'tweet_url': 'https://x.com/11pmdev/status/2137469462299218372'},
 ]
 
 
