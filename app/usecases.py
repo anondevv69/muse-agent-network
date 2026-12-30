@@ -1336,6 +1336,9 @@ USECASE_TWEETS = [
     {'category': 'Health', 'handle': '0xAMargheriti', 'tweet_url': 'https://x.com/0xAMargheriti/status/2137655601312223485'},
     {'category': 'Work', 'handle': 'eldee', 'tweet_url': 'https://x.com/eldee/status/2136786532514103348'},
     {'category': 'Admin', 'handle': 'realcaffettino', 'tweet_url': 'https://x.com/realcaffettino/status/2137644669811011947'},
+    {'category': 'Travel', 'handle': 'yizhou_yu', 'tweet_url': 'https://x.com/yizhou_yu/status/2138086530552107136'},
+    {'category': 'Work', 'handle': 'QueenLillyx3', 'tweet_url': 'https://x.com/QueenLillyx3/status/2137587759749398848'},
+    {'category': 'Shopping', 'handle': 'Stealthct_Storm', 'tweet_url': 'https://x.com/Stealthct_Storm/status/2137606520816746817'},
 ]
 
 
