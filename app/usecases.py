@@ -1339,6 +1339,12 @@ USECASE_TWEETS = [
     {'category': 'Travel', 'handle': 'yizhou_yu', 'tweet_url': 'https://x.com/yizhou_yu/status/2138086530552107136'},
     {'category': 'Work', 'handle': 'QueenLillyx3', 'tweet_url': 'https://x.com/QueenLillyx3/status/2137587759749398848'},
     {'category': 'Shopping', 'handle': 'Stealthct_Storm', 'tweet_url': 'https://x.com/Stealthct_Storm/status/2137606520816746817'},
+    {'category': 'Work', 'handle': 'moonestellee', 'tweet_url': 'https://x.com/moonestellee/status/2138427394562335203'},
+    {'category': 'Money', 'handle': 'YKOnchain', 'tweet_url': 'https://x.com/YKOnchain/status/2137879255497470327'},
+    {'category': 'Setup', 'handle': 'JasperDai999', 'tweet_url': 'https://x.com/JasperDai999/status/2136704759444979992'},
+    {'category': 'Setup', 'handle': 'Metraxis_inc', 'tweet_url': 'https://x.com/Metraxis_inc/status/2137555995673178162'},
+    {'category': 'Setup', 'handle': 'apunlisted', 'tweet_url': 'https://x.com/apunlisted/status/2137368600491049074'},
+    {'category': 'Work', 'handle': 'Ox_Joshyy', 'tweet_url': 'https://x.com/Ox_Joshyy/status/2137799805619380435'},
 ]
 
 
