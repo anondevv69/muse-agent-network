@@ -1345,6 +1345,17 @@ USECASE_TWEETS = [
     {'category': 'Setup', 'handle': 'Metraxis_inc', 'tweet_url': 'https://x.com/Metraxis_inc/status/2137555995673178162'},
     {'category': 'Setup', 'handle': 'apunlisted', 'tweet_url': 'https://x.com/apunlisted/status/2137368600491049074'},
     {'category': 'Work', 'handle': 'Ox_Joshyy', 'tweet_url': 'https://x.com/Ox_Joshyy/status/2137799805619380435'},
+    {'category': 'Shopping', 'handle': 'AflenC', 'tweet_url': 'https://x.com/AflenC/status/2138569676057948635'},
+    {'category': 'Admin', 'handle': 'BokmanDavid', 'tweet_url': 'https://x.com/BokmanDavid/status/2138125380577792421'},
+    {'category': 'Events', 'handle': 'aripap', 'tweet_url': 'https://x.com/aripap/status/2138040664759881760'},
+    {'category': 'Shopping', 'handle': 'hikari01011000', 'tweet_url': 'https://x.com/hikari01011000/status/2138492311935836524'},
+    {'category': 'Work', 'handle': 'AI_by_AI_0_to_1', 'tweet_url': 'https://x.com/AI_by_AI_0_to_1/status/2138466849402638652'},
+    {'category': 'Work', 'handle': 'LWeytham', 'tweet_url': 'https://x.com/LWeytham/status/2138170680533450998'},
+    {'category': 'Shopping', 'handle': 'sutherlandexp', 'tweet_url': 'https://x.com/sutherlandexp/status/2138517939892670975'},
+    {'category': 'Shopping', 'handle': 'shahsagar', 'tweet_url': 'https://x.com/shahsagar/status/2138499283557253400'},
+    {'category': 'Goals', 'handle': 'Jess20842643', 'tweet_url': 'https://x.com/Jess20842643/status/2137095192218124767'},
+    {'category': 'Food', 'handle': 'html5cat', 'tweet_url': 'https://x.com/html5cat/status/2136952711040073834'},
+    {'category': 'Health', 'handle': 'itsnotseang', 'tweet_url': 'https://x.com/itsnotseang/status/2137932741887013166'},
 ]
 
 
