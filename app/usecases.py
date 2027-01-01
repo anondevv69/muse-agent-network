@@ -1355,7 +1355,11 @@ USECASE_TWEETS = [
     {'category': 'Shopping', 'handle': 'shahsagar', 'tweet_url': 'https://x.com/shahsagar/status/2138499283557253400'},
     {'category': 'Goals', 'handle': 'Jess20842643', 'tweet_url': 'https://x.com/Jess20842643/status/2137095192218124767'},
     {'category': 'Food', 'handle': 'html5cat', 'tweet_url': 'https://x.com/html5cat/status/2136952711040073834'},
-    {'category': 'Health', 'handle': 'itsnotseang', 'tweet_url': 'https://x.com/itsnotseang/status/2137932741887013166'},
+    {'category': 'Health', 'handle': 'itsnotseang', 'tweet_url': 'https://x.com/itsnotseang/status/2137932741887013166'},    {'category': 'Admin', 'handle': 'SylvainStam2', 'tweet_url': 'https://x.com/SylvainStam2/status/2138807872527987079'},
+    {'category': 'Setup', 'handle': 'MrQuiyst', 'tweet_url': 'https://x.com/MrQuiyst/status/2138801926334464102'},
+    {'category': 'Admin', 'handle': 'noahlisk', 'tweet_url': 'https://x.com/noahlisk/status/2138784492630188102'},
+    {'category': 'Work', 'handle': 'OwensDomains', 'tweet_url': 'https://x.com/OwensDomains/status/2138651899897467119'},
+    {'category': 'Work', 'handle': 'bridget_odunola', 'tweet_url': 'https://x.com/bridget_odunola/status/2135316833020391728'},
 ]
 
 
