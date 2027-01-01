@@ -1360,6 +1360,9 @@ USECASE_TWEETS = [
     {'category': 'Admin', 'handle': 'noahlisk', 'tweet_url': 'https://x.com/noahlisk/status/2138784492630188102'},
     {'category': 'Work', 'handle': 'OwensDomains', 'tweet_url': 'https://x.com/OwensDomains/status/2138651899897467119'},
     {'category': 'Work', 'handle': 'bridget_odunola', 'tweet_url': 'https://x.com/bridget_odunola/status/2135316833020391728'},
+    {'category': 'Work', 'handle': 'fmrib00', 'tweet_url': 'https://x.com/fmrib00/status/2138991044658380898'},
+    {'category': 'Goals', 'handle': 'AnaheraChuba', 'tweet_url': 'https://x.com/AnaheraChuba/status/2138758238141125020'},
+    {'category': 'Work', 'handle': 'nicktheriot_', 'tweet_url': 'https://x.com/nicktheriot_/status/2138405770538410285'},
 ]
 
 
