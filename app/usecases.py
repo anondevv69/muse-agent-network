@@ -1369,6 +1369,9 @@ USECASE_TWEETS = [
     {'category': 'Goals', 'handle': 'TheNormieAIGuy', 'tweet_url': 'https://x.com/TheNormieAIGuy/status/2138640129883324522'},
     {'category': 'Work', 'handle': 'ffroliva', 'tweet_url': 'https://x.com/ffroliva/status/2139143786634592632'},
     {'category': 'Work', 'handle': 'kafiussamhanus', 'tweet_url': 'https://x.com/kafiussamhanus/status/2138848830934433804'},
+    {'category': 'Admin', 'handle': 'CCMyAIAssistant', 'tweet_url': 'https://x.com/CCMyAIAssistant/status/2139342712642085285'},
+    {'category': 'Work', 'handle': 'quarbby', 'tweet_url': 'https://x.com/quarbby/status/2139311365626142725'},
+    {'category': 'Work', 'handle': 'jatinsapra', 'tweet_url': 'https://x.com/jatinsapra/status/2139256906468184149'},
 ]
 
 
