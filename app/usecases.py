@@ -1363,6 +1363,12 @@ USECASE_TWEETS = [
     {'category': 'Work', 'handle': 'fmrib00', 'tweet_url': 'https://x.com/fmrib00/status/2138991044658380898'},
     {'category': 'Goals', 'handle': 'AnaheraChuba', 'tweet_url': 'https://x.com/AnaheraChuba/status/2138758238141125020'},
     {'category': 'Work', 'handle': 'nicktheriot_', 'tweet_url': 'https://x.com/nicktheriot_/status/2138405770538410285'},
+    {'category': 'Admin', 'handle': '_HaleYea', 'tweet_url': 'https://x.com/_HaleYea/status/2139174534368436297'},
+    {'category': 'Work', 'handle': 'ChrisTwiggsPM', 'tweet_url': 'https://x.com/ChrisTwiggsPM/status/2138862009848316010'},
+    {'category': 'Work', 'handle': 'Ox_Joshyy', 'tweet_url': 'https://x.com/Ox_Joshyy/status/2138640340009578582'},
+    {'category': 'Goals', 'handle': 'TheNormieAIGuy', 'tweet_url': 'https://x.com/TheNormieAIGuy/status/2138640129883324522'},
+    {'category': 'Work', 'handle': 'ffroliva', 'tweet_url': 'https://x.com/ffroliva/status/2139143786634592632'},
+    {'category': 'Work', 'handle': 'kafiussamhanus', 'tweet_url': 'https://x.com/kafiussamhanus/status/2138848830934433804'},
 ]
 
 
